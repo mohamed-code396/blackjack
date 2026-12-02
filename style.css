@@ -1,0 +1,27 @@
+h1{
+    color: goldenrod;
+    font-size: 55px;
+}
+body{
+    text-align: center;
+    background-color: rgb(27, 110, 27);
+    color: white;
+    font-size:40px;
+    font-weight: bold;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#message-el{
+    font-style: italic;
+}
+button{
+ width: 300px;
+ font-size: 30px;
+ padding: 20px 30px;
+ margin: 5px;
+ border: none;
+ border-radius: 5px;
+ color: rgb(27, 110, 27);
+ background-color: goldenrod;
+ cursor: pointer;
+font-weight: bold;
+}
